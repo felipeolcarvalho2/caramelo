@@ -7,7 +7,7 @@ body{margin:0}[hidden]{display:none!important}img{max-width:100%}
 }
 
 *{box-sizing:border-box}
-body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:1.08rem;line-height:1.55;padding-bottom:4.5rem}
+body{background:var(--paper);color:var(--ink);font-family:var(--text);font-size:1.08rem;line-height:1.55;padding-bottom:calc(4.5rem + env(safe-area-inset-bottom,0px))}
 @media (min-width:54rem){body{padding-bottom:0}}
 .page{max-width:70rem;margin:0 auto;padding-block:1.15rem 3.5rem;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
 h1,h2,h3{font-family:var(--head);margin:0;text-wrap:balance}
@@ -19,8 +19,6 @@ svg.paw{fill:currentColor;flex:none}
 .mast{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.5rem 1.2rem;align-items:center}
 .logo{display:inline-flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:700;font-size:1.25rem;color:var(--deep)}
 .logo svg{color:var(--green)}
-.ja-btn{display:inline-flex;align-items:center;padding:.4rem .9rem;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.24);text-decoration:none;font-size:.92rem;font-weight:800;color:var(--on-deep)}
-.ja-btn:hover{background:rgba(255,255,255,.2)}
 
 .badges-top{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
 .pill-tag,.pill-price{display:inline-flex;align-items:center;gap:.38rem;font-size:.82rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;padding:.32rem .75rem;border-radius:999px}
@@ -153,6 +151,10 @@ main.page{padding-block:0 3.5rem}
 .final h2{font-size:clamp(1.65rem,4.5vw,2.4rem);font-weight:700;max-width:24ch}
 .final .btn{margin-top:.25rem;padding-inline:2.2rem;background:var(--leaf);color:var(--deep);box-shadow:none}
 
+.rodape{background:var(--paper);color:var(--muted);text-align:center;font-size:.86rem;line-height:1.5}
+.rodape .page{padding-block:1.5rem}
+.rodape p{max-width:44rem;margin:0 auto}
+
 .sticky-cta{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(22,62,44,.97);color:var(--on-deep);padding:.65rem 1rem calc(.65rem + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;align-items:center;gap:.75rem;box-shadow:0 -8px 24px rgba(0,0,0,.28);border-top:1px solid rgba(184,226,172,.25);transition:transform .25s ease,opacity .25s ease}
 .sticky-cta.hide{transform:translateY(110%);opacity:0;pointer-events:none}
 .sticky-info{display:grid;line-height:1.2}
@@ -168,6 +170,9 @@ html{scroll-behavior:smooth}
   .pay{order:-1}
   .numeros dl{grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem}
 }
+@media (max-width:30rem){
+  .pay{padding:1.2rem;border-radius:22px}
+}
 @media (prefers-reduced-motion:no-preference){
   @keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
   @keyframes pulse{50%{opacity:.25;transform:scale(.7)}}
@@ -176,13 +181,10 @@ html{scroll-behavior:smooth}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
-.meta-box{margin-top:.85rem;background:var(--card);border:1.5px solid var(--rule);border-radius:16px;padding:.75rem .9rem;display:grid;gap:.42rem}
-.meta-nums{display:flex;justify-content:space-between;align-items:baseline;gap:.5rem;font-size:.9rem;color:var(--muted);font-variant-numeric:tabular-nums}
-.meta-atual b{font-family:var(--head);font-size:1.18rem;color:var(--green)}
-.meta-alvo b{color:var(--ink)}
-.meta-track{height:10px;border-radius:999px;background:var(--mint);overflow:hidden}
-.meta-fill{height:100%;border-radius:999px;background:linear-gradient(90deg,var(--green) 0%,var(--caramel) 100%)}
-.meta-foot{display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.78rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
-
-.dobro-banner{margin-top:.65rem;background:var(--caramel-soft);border:1.5px solid rgba(212,131,29,.35);border-radius:14px;padding:.58rem .85rem;font-size:.86rem;line-height:1.35;color:#7A4404;font-weight:700;text-align:center}
+.dobro-banner{margin-top:1rem;background:var(--caramel-soft);border:1.5px solid rgba(212,131,29,.35);border-radius:14px;padding:.62rem .85rem;font-size:.86rem;line-height:1.35;color:#7A4404;font-weight:700;text-align:center}
 .dobro-banner b{color:#5E3300}
+#e1 .vals{margin-top:1.05rem}
+#e1 .sum{margin-top:1rem}
+#e1 .campo{margin-top:1rem}
+#e1 .btn-cta{margin-top:1.15rem}
+#e1 .trust-row{margin-top:.85rem}

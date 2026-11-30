@@ -59,11 +59,6 @@ render();
 try {
   const savedEmail = localStorage.getItem("gc_email");
   if (savedEmail && $("f-email") && !$("f-email").value) $("f-email").value = savedEmail;
-  const g = localStorage.getItem("gc_guia");
-  if (g && g.indexOf("/guia?id=") === 0) {
-    $("ja").href = g;
-    $("ja").textContent = "Abrir meu guia";
-  }
 } catch (e) {}
 
 /* ---- etapas ---- */
