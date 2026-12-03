@@ -1,5 +1,5 @@
 /* ============ CONFIGURAÇÃO ============
-   Checkout hospedado pela SyncPayments. */
+   Checkout hospedado pela Cakto. */
 const OPCOES = [
   { v: 10.99, sub: "", badge: "" },
   { v: 18.99, sub: "", badge: "Mais escolhido" },
@@ -8,10 +8,10 @@ const OPCOES = [
 ];
 const VALOR_PADRAO = 10.99;
 const LINKS_PAGAMENTO = {
-  "10.99": "https://link.syncpayments.com.br/qW0IWG",
-  "18.99": "https://link.syncpayments.com.br/Cx490h",
-  "26.99": "https://link.syncpayments.com.br/CyOcfB",
-  "49.99": "https://link.syncpayments.com.br/LzPUXW",
+  "10.99": "https://pay.cakto.com.br/32adz9j_1405615",
+  "18.99": "https://pay.cakto.com.br/3fj9krg",
+  "26.99": "https://pay.cakto.com.br/9xxndgu",
+  "49.99": "https://pay.cakto.com.br/s3shcak",
 };
 const IMPACTO = {
   10.99: "",
